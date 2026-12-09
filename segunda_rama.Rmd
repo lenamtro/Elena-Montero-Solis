@@ -3,11 +3,9 @@ title: "Repositorio"
 author: "Elena Montero Solis"
 date: "2026-12-09"
 output: 
-  github_document:
-    html_preview: FALSE
   html_document:
-  toc: TRUE
-  number_sections: TRUE
+    toc: TRUE
+    number_sections: TRUE
 ---
 
 ```{r setup, include=FALSE}
